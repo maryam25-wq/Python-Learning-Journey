@@ -1,0 +1,7 @@
+colors = ["Red","Blue","Green","Yellow"]
+
+for y in colors:
+     if  y=="Blue":
+          print(f"My favorite colors is {y}")
+     else:
+          print(y)
