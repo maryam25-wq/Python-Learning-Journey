@@ -1,0 +1,9 @@
+attendes =["Alice","Bob","Charlie"]
+for person in attendes:
+      print(person)
+      response=input("Is this person attending ? (yes/no): ")
+      if response=="Yes".lower():
+         print("Attendance Confirmed!")
+      else:
+         print("Attendance not Confirmed!")
+      print("-------------")
