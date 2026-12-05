@@ -1,9 +1,11 @@
-attendes =["Alice","Bob","Charlie"]
-for person in attendes:
-      print(person)
-      response=input("Is this person attending ? (yes/no): ").lower()
-      if response=="Yes":
-         print("Attendance Confirmed!")
-      elif response=="No":
-         print("Attendance not Confirmed!")
-      print("-------------")
+
+atendees_input=input("Enter the name of attendees separted by commas: ")
+atendees=atendees_input.split(", ")
+for person in atendees :
+    print("\n "+person+"\n")
+    reponse= input(" Is this person attending ? (Yes/No): ").lower()
+    if reponse=="Yes":
+        print("Attendance confirmed")
+    else:
+         print("Attendance not confirmed")
+    print("--------------")
