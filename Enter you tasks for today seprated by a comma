@@ -1,0 +1,31 @@
+tasks_list=input("Enter you tasks for today seprated by a comma :  ").split(", ")
+
+done_tasks=[]
+ongoing_tasks=[]
+
+for task in tasks_list:
+    print(f" \n {task} \n")
+    done =input(f"Did you finish {task} alredy? \n").lower()
+    if done=="yes":
+        print("Nice Job")
+        done_tasks.append(task)
+    else:
+        print("Try not to put it off ")
+        ongoing_tasks.append(task)
+    print("-----------")
+
+
+see_progress=input("Do you to see your today's progress? (yes,no) \n ")
+if see_progress=="no":
+    input(" Plese hit Enter to exit ")
+else:
+    print ("""
+    ************  Done Tasks *************
+""")
+    print(done_tasks)
+
+    print ("""
+        ************  Ongoing Tasks *************
+    """)
+    print(ongoing_tasks)
+    
