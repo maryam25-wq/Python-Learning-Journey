@@ -1,0 +1,28 @@
+items = []
+prices = []
+print("\n ***** Welcome to iShop calcuator ***** \n   ")
+number_of_itrems=int(input("How many items are there in your basket today ?"))
+
+
+if number_of_itrems > 0:
+    print("\n  Let's get to counting them ...")
+    for i in range(0, number_of_itrems ):
+        name=input(f"Please tell me the name of the item number {i+1} ")
+        items.append(name)
+        price =float(input(f"What is the price of {name}\n $"))
+        prices.append(price)
+
+    choice =input(" Would you like to see your entire basket items   ").lower()
+    if choice=="yes":
+      print(items)
+      see_price=input("Would you like to see how moch it'll cost. ").lower()
+      if see_price=="yes":
+        print("\n Buying these items will cost: ")
+        print(sum(prices))
+      else:
+        input("Press enter to exit ")
+    else:
+      input("Press enter to exit ")
+
+else:
+    print("seems like you're not in the mood for shopping today ")
